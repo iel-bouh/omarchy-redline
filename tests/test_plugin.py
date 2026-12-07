@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Unit, UI-safety, and marketplace-compliance tests for io.github.iel-bouh.model-monitor."""
+"""Unit, UI-safety, and marketplace-compliance tests for io.github.iel-bouh.redline."""
 
 from __future__ import annotations
 
@@ -45,7 +45,7 @@ def test_marketplace_structure_and_qml_safety() -> None:
 
     manifest = json.loads((PLUGIN_DIR / "manifest.json").read_text(encoding="utf-8"))
     assert manifest["schemaVersion"] == 1
-    assert manifest["id"] == "io.github.iel-bouh.model-monitor"
+    assert manifest["id"] == "io.github.iel-bouh.redline"
     assert not manifest["id"].startswith("omarchy.")
     assert manifest["barWidget"]["defaultSection"] in (
         "left",

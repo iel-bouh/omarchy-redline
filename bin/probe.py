@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Lightweight, zero-dependency system telemetry probe for io.github.iel-bouh.model-monitor.
+"""Lightweight, zero-dependency system telemetry probe for io.github.iel-bouh.redline.
 
 Reads local CPU, GPU (NVIDIA / AMD / Intel i915 & xe), RAM, swap, root disk
 usage & block I/O, thermal sensors, thermal throttle counters, and active local

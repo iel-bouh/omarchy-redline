@@ -7,7 +7,7 @@ import "Model.js" as Model
 
 Ui.BarWidget {
   id: root
-  moduleName: "io.github.iel-bouh.model-monitor"
+  moduleName: "io.github.iel-bouh.redline"
 
   implicitWidth: button.implicitWidth
   implicitHeight: button.implicitHeight

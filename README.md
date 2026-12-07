@@ -1,8 +1,8 @@
-# Omarchy Model Monitor
+# Redline
 
-An Omarchy shell bar widget (`io.github.iel-bouh.model-monitor`) that monitors machine load, thermals, and health while running local AI models.
+An Omarchy shell bar widget (`io.github.iel-bouh.redline`) that monitors machine load, thermals, and health while running local AI models — turning the bar icon red when metrics blow up.
 
-![Model Monitor preview](preview.png)
+![Redline preview](preview.png)
 
 ## Features
 
@@ -20,13 +20,13 @@ An Omarchy shell bar widget (`io.github.iel-bouh.model-monitor`) that monitors m
 Install directly from GitHub with the Omarchy CLI:
 
 ```bash
-omarchy plugin add https://github.com/iel-bouh/omarchy-model-monitor --enable
+omarchy plugin add https://github.com/iel-bouh/omarchy-redline --enable
 ```
 
 If you want to place it in a specific bar section:
 
 ```bash
-omarchy bar put io.github.iel-bouh.model-monitor --section right
+omarchy bar put io.github.iel-bouh.redline --section right
 ```
 
 ## Usage
@@ -40,13 +40,13 @@ omarchy bar put io.github.iel-bouh.model-monitor --section right
 All thresholds and display options can be configured via `omarchy bar set` or the Omarchy bar settings UI:
 
 ```bash
-omarchy bar set io.github.iel-bouh.model-monitor pollIntervalSec 2
-omarchy bar set io.github.iel-bouh.model-monitor showBarSparkline true
-omarchy bar set io.github.iel-bouh.model-monitor cpuAlertPercent 90
-omarchy bar set io.github.iel-bouh.model-monitor gpuAlertPercent 92
-omarchy bar set io.github.iel-bouh.model-monitor memAlertPercent 88
-omarchy bar set io.github.iel-bouh.model-monitor diskAlertPercent 90
-omarchy bar set io.github.iel-bouh.model-monitor tempAlertC 85
+omarchy bar set io.github.iel-bouh.redline pollIntervalSec 2
+omarchy bar set io.github.iel-bouh.redline showBarSparkline true
+omarchy bar set io.github.iel-bouh.redline cpuAlertPercent 90
+omarchy bar set io.github.iel-bouh.redline gpuAlertPercent 92
+omarchy bar set io.github.iel-bouh.redline memAlertPercent 88
+omarchy bar set io.github.iel-bouh.redline diskAlertPercent 90
+omarchy bar set io.github.iel-bouh.redline tempAlertC 85
 ```
 
 ## Dependencies
@@ -62,7 +62,7 @@ No network access, background daemons, root privileges, or external Python packa
 Disable and remove the plugin with the Omarchy CLI:
 
 ```bash
-omarchy plugin remove io.github.iel-bouh.model-monitor
+omarchy plugin remove io.github.iel-bouh.redline
 ```
 
 ## License

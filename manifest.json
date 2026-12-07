@@ -1,21 +1,21 @@
 {
   "schemaVersion": 1,
-  "id": "io.github.iel-bouh.model-monitor",
-  "name": "Model Monitor",
+  "id": "io.github.iel-bouh.redline",
+  "name": "Redline",
   "version": "1.0.0",
   "author": "iel-bouh",
   "license": "MIT",
-  "repository": "https://github.com/iel-bouh/omarchy-model-monitor",
-  "description": "Live CPU graph, GPU, memory, disk, and thermal health monitor for local model workloads, turning the bar icon red when metrics blow up.",
+  "repository": "https://github.com/iel-bouh/omarchy-redline",
+  "description": "Live CPU graph, GPU, memory, disk, and thermal health monitor for local AI model workloads — turns the bar icon red when metrics blow up.",
   "kinds": ["bar-widget"],
   "entryPoints": {
     "barWidget": "BarWidget.qml"
   },
   "barWidget": {
-    "displayName": "Model Monitor",
+    "displayName": "Redline",
     "description": "Live CPU graph, GPU, memory, disk, and thermal health monitor for local models.",
     "category": "System",
-    "aliases": ["model monitor", "local models", "gpu", "cpu", "memory", "disk", "thermals", "health"],
+    "aliases": ["redline", "model monitor", "local models", "gpu", "cpu", "memory", "disk", "thermals", "health"],
     "allowMultiple": false,
     "defaultSection": "right",
     "defaults": {
